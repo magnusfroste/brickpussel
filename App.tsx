@@ -417,7 +417,7 @@ export default function App() {
           
           {/* Demo Mode Overlay Button */}
           {isDemoMode && (
-            <div className="absolute -bottom-24 left-0 right-0 flex justify-center animate-bounce">
+            <div className="demo-knapp absolute -bottom-24 left-0 right-0 flex justify-center animate-bounce">
               <button
                 onClick={exitDemo}
                 className="group relative inline-flex items-center gap-3 bg-gradient-to-r from-indigo-600 to-blue-500 text-white px-10 py-5 rounded-full font-bold text-2xl shadow-xl hover:scale-105 transition-all hover:shadow-indigo-500/50"
